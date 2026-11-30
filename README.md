@@ -1,9 +1,10 @@
 <h1 align="center">Hello World, I'm Yazmyn</h1>
 <h3 align="center">A passionate Unity Gameplay Programmer.</h3>
 
+<h3 align="left">GitHub Trophies:</h3>
 <p align="left"><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-liard-delta.vercel.app/?username=yazmyn-s" alt="GitHub trophies for yazmyn-s" /></a></p>
 
-
+<h3 align="left">Profile Summary</h3>
 - 🔭 I’m currently working on [Paradise Project](https://github.com/Think-Round-Inc/PP-360-walkthrough)
 - 🌱 I'm currently learning **VR/AR Game Development**
 - 👯 I’m looking to collaborate with [Resilience Inc.](https://www.mylearningtools.org/join-us/)
@@ -18,6 +19,7 @@
 <p align="left">
 <a href="https://linkedin.com/in/yazmyns" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yazmyns" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/yazmyn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="yazmyn" height="30" width="40" /></a>
+<a href="https://github.com/yazmyn-s" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="yazmyn-s" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -30,15 +32,6 @@
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yazmyn-s&" alt="yazmyn-s" /></p>
 
 
-
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/yazmyn-s" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="yazmyn-s" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/yazmyns" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yazmyns" height="30" width="40" /></a>
-<a href="https://leetcode.com/yazmyn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="yazmyn" height="30" width="40" /></a>
-</p>
 
 <h3 align="left">Languages and Tools:</h3>
 height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/reactnative" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=react" alt="reactnative" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/typescript" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/unity" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=unity" alt="unity" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/unreal" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=unreal" alt="unreal" width="40" height="40"/> </a></p>
