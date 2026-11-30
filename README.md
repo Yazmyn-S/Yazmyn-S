@@ -44,20 +44,22 @@ What drives me to keep developing is projects where I can see a direct impact, l
 ## Languages
 - 🇬🇧 **English** · ![Native](https://img.shields.io/badge/-Native-00e87a?style=flat-square)
 
-## GitHub Signals
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Yazmyn-S&amp;show_icons=true&amp;theme=cobalt&amp;hide_border=true" alt="Yazmyn Sims GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yazmyn-S&amp;layout=donut&amp;langs_count=8&amp;theme=cobalt&amp;hide_border=true" alt="Donut chart of languages in Yazmyn Sims’s public repositories" />
-
-[![GitHub contribution streak](https://streak-stats.demolab.com/?user=Yazmyn-S&theme=cobalt&hide_border=true)](https://github.com/DenverCoder1/github-readme-streak-stats)
-
-
 ## GitHub Statistics
+
+
+<p align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+      <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yazmyn-S&amp;layout=donut&amp;langs_count=8&amp;theme=cobalt&amp;hide_border=true" alt="Donut chart of languages in Yazmyn Sims’s public repositories" />
+      <br>  
+      <img src="https://streak-stats.demolab.com/?user=Yazmyn-S&amp;theme=cobalt&amp;hide_border=true&amp;background=193549" alt="GitHub contribution streak" />
+      <br>
+      <img width="58%" src="https://github-readme-stats.vercel.app/api?username=Yazmyn-S&amp;show_icons=true&amp;theme=cobalt&amp;hide_border=true" alt="Yazmyn Sims GitHub stats" />
+    
+  </a>
+</p>
+
 [![GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Yazmyn-S&theme=cobalt&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 [![Yazmyn Sims trophies](./trophy.svg)](https://github.com/ryo-ma/github-profile-trophy)
-
-
-### Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yazmyn-S/Yazmyn-S/output/github-contribution-grid-snake-dark.svg">
@@ -70,7 +72,6 @@ What drives me to keep developing is projects where I can see a direct impact, l
 
 <div align="center">
   <sub>
-    <a href="https://lebedevnet.github.io/ReadmeForge/">Open ReadmeForge</a> ·
-    <a href="https://sites.google.com/view/ysims-portfolio/main-projects?authuser=0">Get in touch</a>
+    <a href="https://sites.google.com/view/ysims-portfolio/main-projects?authuser=0">Portfolio</a>
   </sub>
 </div>
