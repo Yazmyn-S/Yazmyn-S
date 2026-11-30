@@ -19,9 +19,9 @@ What drives me to keep developing is projects where I can see a direct impact, l
 
 Explore my projects and feel free to reach out!
 
-> Building something interesting? Let's connect: https://sites.google.com/view/ysims-portfolio/main-projects?authuser=0
+> Building something interesting? Let's connect: Yazmynthe1@gmail.com
 
-## Snapshot
+## Profile Overview
 
 - ⌖ **Location** · San Francisco Bay Area
 - ⌗ **Experience** · 5+ years making and shipping games
@@ -33,68 +33,61 @@ Explore my projects and feel free to reach out!
 
 - [Paradise Project](https://github.com/Think-Round-Inc/PP-360-walkthrough) — A 3D Art Walkthrough that serves as a reminder that we are all apart of one big human family.
 
-## Tools I Reach For
+## Stack
 
-**Languages**
+**Game Development**
 
-<img src="https://skillicons.dev/icons?i=cs,cpp,python,js,html,css,ts&theme=dark" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=cs,cpp,python,unity,unreal,figma,githubactions,git,linux,vscode&theme=dark" alt="DevOps & Cloud"/>
 
-**Frontend**
+**Web Development**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue&theme=dark" alt="Frontend"/>
+<img src="https://skillicons.dev/icons?i=js,html,css,figma,githubactions,git,linux,vscode&theme=dark" alt="DevOps & Cloud"/>
 
-**Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,mongodb&theme=dark" alt="Backend & Databases"/>
+**Other**
 
-**DevOps & Cloud**
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,nodejs,mongodb&theme=dark" alt="Frontend"/>
 
-<img src="https://skillicons.dev/icons?i=figma,githubactions,git,linux,vscode&theme=dark" alt="DevOps & Cloud"/>
 
 ## Languages
 - 🇬🇧 **English** · ![Native](https://img.shields.io/badge/-Native-00e87a?style=flat-square)
 
 ## GitHub Signals
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=https%3A%2F%2Fgithub.com%2FYazmyn-S&show_icons=true&theme=cobalt&include_all_commits=true&count_private=true&hide_border=true" alt="Yazmyn Sims stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Yazmyn-S&amp;show_icons=true&amp;theme=cobalt&amp;include_all_commits=true&amp;hide_border=true" alt="Yazmyn Sims GitHub stats" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=https%3A%2F%2Fgithub.com%2FYazmyn-S&layout=compact&langs_count=8&theme=cobalt&hide_border=true" alt="Yazmyn Sims top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yazmyn-S&amp;layout=donut&amp;langs_count=8&amp;theme=cobalt&amp;hide_border=true" alt="Donut chart of languages in Yazmyn Sims’s public repositories" />
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=https%3A%2F%2Fgithub.com%2FYazmyn-S&theme=cobalt&hide_border=true)](https://git.io/streak-stats)
+[![GitHub contribution streak](https://streak-stats.demolab.com/?user=Yazmyn-S&theme=cobalt&hide_border=true)](https://github.com/DenverCoder1/github-readme-streak-stats)
 
 ## Extras
 
+<!--
 ### Trophies
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=https%3A%2F%2Fgithub.com%2FYazmyn-S&theme=tokyonight&column=6&no-frame=true&margin-w=8" alt="Yazmyn Sims trophies"/>
-
-</div>
+[![Yazmyn Sims trophies](./trophy.svg)](https://github.com/ryo-ma/github-profile-trophy)
+-->
 
 ### Activity
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=https%3A%2F%2Fgithub.com%2FYazmyn-S&theme=cobalt&hide_border=true&area=true)](https://github-readme-activity-graph.vercel.app/graph?username=https%3A%2F%2Fgithub.com%2FYazmyn-S&theme=cobalt&hide_border=true&area=true)
+[![GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Yazmyn-S&theme=cobalt&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
+<!--
 ### Contribution Snake
 
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/https%3A%2F%2Fgithub.com%2FYazmyn-S/https%3A%2F%2Fgithub.com%2FYazmyn-S/output/github-contribution-grid-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/https%3A%2F%2Fgithub.com%2FYazmyn-S/https%3A%2F%2Fgithub.com%2FYazmyn-S/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yazmyn-S/Yazmyn-S/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/Yazmyn-S/Yazmyn-S/output/github-contribution-grid-snake.svg">
 </picture>
-
-</div>
-
-> Requires GitHub Actions setup
+-->
 
 ## Quote
 
-> "Choose a job you love, and you will never have to work a day in your life""
+> “Choose a job you love, and you will never have to work a day in your life.”
 
 <div align="center">
-
-<sub>[Open ReadmeForge](https://lebedevnet.github.io/ReadmeForge/) · [Get in touch](https://sites.google.com/view/ysims-portfolio/main-projects?authuser=0)</sub>
-
+  <sub>
+    <a href="https://lebedevnet.github.io/ReadmeForge/">Open ReadmeForge</a> ·
+    <a href="https://sites.google.com/view/ysims-portfolio/main-projects?authuser=0">Get in touch</a>
+  </sub>
 </div>
