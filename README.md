@@ -1,60 +1,100 @@
-<h1 align="center">Hello World, I'm Yazmyn</h1>
-<h3 align="center">A passionate Unity Gameplay Programmer.</h3>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00e0ff&height=240&section=header&text=Yazmyn%20Sims&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Unity%2FC%23%20Gameplay%20Programmer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Yazmyn Sims banner"/>
+</div>
 
-<h3 align="left">GitHub Trophies:</h3>
-<p align="left"><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-liard-delta.vercel.app/?username=yazmyn-s" alt="GitHub trophies for yazmyn-s" /></a></p>
+## Yazmyn Sims
 
-<h3 align="left">Profile Summary</h3>
-- 🔭 I’m currently working on [Paradise Project](https://github.com/Think-Round-Inc/PP-360-walkthrough)
-- 🌱 I'm currently learning **VR/AR Game Development**
-- 👯 I’m looking to collaborate with [Resilience Inc.](https://www.mylearningtools.org/join-us/)
-- 🤝 I'm looking for help with **learning system design.**
-- 👨‍💻 All of my projects are available at [https://sites.google.com/view/ysims-portfolio/main-projects?authuser=0](https://sites.google.com/view/ysims-portfolio/main-projects?authuser=0)
-- 💬 Ask me about **Unity Game Development and Programming.**
-- 📫 How to reach me **yazmynthe1@gmail.com**
-- 📄 Know about my experiences [https://docs.google.com/document/d/1ReacDVENB9PcKuFyZylLBQPX3ICJuq896igHpyiCMqc/edit?usp=sharing](https://docs.google.com/document/d/1ReacDVENB9PcKuFyZylLBQPX3ICJuq896igHpyiCMqc/edit?usp=sharing)
-- ⚡ Fun fact **I'll come back to this...**
+**Unity/C# Gameplay Programmer**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=yazmyn-s&show_icons=true&locale=en&layout=compact" alt="yazmyn-s" /></p>
-<br>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=yazmyn-s&show_icons=true&locale=en" alt="yazmyn-s" /></p>
-<br>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=yazmyn-s&" alt="yazmyn-s" /></p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=a855f7&center=true&vCenter=true&width=640&lines=Developing%202D%20and%203D%20experiences;Open%20to%20thoughtful%20collaboration;Curious%20about%20the%20Serious%20Games%20Space)](https://git.io/typing-svg)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/yazmyns" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yazmyns" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/yazmyn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="yazmyn" height="30" width="40" /></a>
-<a href="https://github.com/yazmyn-s" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="yazmyn-s" height="30" width="40" /></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yazmyns/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Yazmynthe1@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://sites.google.com/view/ysims-portfolio/main-projects?authuser=0)
 
-<h3 align="left">Game Development Languages and Tools:</h3>
-<a href="https://developer.mozilla.org/en-US/docs/Web/unity" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=unity" alt="unity" width="40" height="40"/> </a>
-  <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> 
+![Open to work](https://img.shields.io/badge/%F0%9F%9F%A2%20Open%20to%20work-a855f7?style=flat-square) [![Building -&gt; Paradise Project](https://img.shields.io/badge/Building%20-%3E%20Paradise%20Project-6366f1?style=flat-square&logo=github&logoColor=white)](https://github.com/Think-Round-Inc/PP-360-walkthrough) ![San Francisco Bay Area](https://img.shields.io/badge/San%20Francisco%20Bay%20Area-333?style=flat-square)
 
-<a href="https://developer.mozilla.org/en-US/docs/Web/unreal" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=unreal" alt="unreal" width="40" height="40"/> </a></p>
-<a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-<a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> 
+I’m a Computer Science graduate and developer who enjoys solving problems and creating experiences. My background includes software and game development internships, but I specialize in Unity (C#) Gameplay Programming. I enjoy implementing systems, physics, and player mechanics but I'm familiar animation and optimization programming as well. I’ve managed game development teams utilizing the agile methodology and I’ve shipped 5+ Unity titles (check out AmIY2K and Well Witches in my portfolio).
+In my non-technical roles, I like to find and solve problems. For example, I created a data analysis project to track how often employees are assigned to different jobs. Then I created a scheduler application to distribute assignments more evenly.
+My most used languages are C#, C++, and Python, but I have experience with SQL, JavaScript, HTML, and CSS as well. I’ve worked both collaboratively and independently: in person and remote. My projects have ranged from gameplay artificial intelligence to web applications and data tracking tools.
+What drives me to keep developing is projects where I can see a direct impact, like a player who enjoyed a game mechanic I implemented or a coworker impressed with my scheduler’s features.
 
+Explore my projects and feel free to reach out!
 
-<h3 align="left">Web Developemnt Languages and Tools:</h3>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
+> Building something interesting? Let's connect: https://sites.google.com/view/ysims-portfolio/main-projects?authuser=0
 
+## Snapshot
 
+- ⌖ **Location** · San Francisco Bay Area
+- ⌗ **Experience** · 5+ years making and shipping games
+- ◎ **Education** · University of California: Santa Cruz
+- ⟳ **Learning** · VR/AR Game Development
+- ✦ **Fun fact** · I'll come back for this one...
 
+## Featured Projects
 
-<h3 align="left">Side Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>  
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
-  <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+- [Paradise Project](https://github.com/Think-Round-Inc/PP-360-walkthrough) — A 3D Art Walkthrough that serves as a reminder that we are all apart of one big human family.
 
+## Tools I Reach For
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=cs,cpp,python,js,html,css,ts&theme=dark" alt="Languages"/>
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue&theme=dark" alt="Frontend"/>
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,mongodb&theme=dark" alt="Backend & Databases"/>
+
+**DevOps & Cloud**
+
+<img src="https://skillicons.dev/icons?i=figma,githubactions,git,linux,vscode&theme=dark" alt="DevOps & Cloud"/>
+
+## Languages
+- 🇬🇧 **English** · ![Native](https://img.shields.io/badge/-Native-00e87a?style=flat-square)
+
+## GitHub Signals
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=https%3A%2F%2Fgithub.com%2FYazmyn-S&show_icons=true&theme=cobalt&include_all_commits=true&count_private=true&hide_border=true" alt="Yazmyn Sims stats"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=https%3A%2F%2Fgithub.com%2FYazmyn-S&layout=compact&langs_count=8&theme=cobalt&hide_border=true" alt="Yazmyn Sims top languages"/>
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=https%3A%2F%2Fgithub.com%2FYazmyn-S&theme=cobalt&hide_border=true)](https://git.io/streak-stats)
+
+## Extras
+
+### Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=https%3A%2F%2Fgithub.com%2FYazmyn-S&theme=tokyonight&column=6&no-frame=true&margin-w=8" alt="Yazmyn Sims trophies"/>
+
+</div>
+
+### Activity
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=https%3A%2F%2Fgithub.com%2FYazmyn-S&theme=cobalt&hide_border=true&area=true)](https://github-readme-activity-graph.vercel.app/graph?username=https%3A%2F%2Fgithub.com%2FYazmyn-S&theme=cobalt&hide_border=true&area=true)
+
+### Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/https%3A%2F%2Fgithub.com%2FYazmyn-S/https%3A%2F%2Fgithub.com%2FYazmyn-S/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/https%3A%2F%2Fgithub.com%2FYazmyn-S/https%3A%2F%2Fgithub.com%2FYazmyn-S/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
+> Requires GitHub Actions setup
+
+## Quote
+
+> "Choose a job you love, and you will never have to work a day in your life""
+
+<div align="center">
+
+<sub>[Open ReadmeForge](https://lebedevnet.github.io/ReadmeForge/) · [Get in touch](https://sites.google.com/view/ysims-portfolio/main-projects?authuser=0)</sub>
+
+</div>
