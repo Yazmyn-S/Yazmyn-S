@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7b2ff7,100:00e0ff&height=240&section=header&text=Yazmyn%20Sims&fontSize=68&fontColor=ffffff&fontAlignY=38&fontStyle=bold&desc=Unity%2FC%23%20Gameplay%20Programmer&descSize=20&descAlignY=58&descColor=ffffffaa&animation=fadeIn&stroke=ffffff&strokeWidth=2" width="100%" alt="Yazmyn Sims banner"/>
 </div>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=a855f7&center=true&vCenter=true&width=640&lines=Developing%202D%20and%203D%20experiences;Open%20to%20thoughtful%20collaboration;Curious%20about%20the%20Serious%20Games%20Space)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00e87a&center=true&vCenter=true&width=640&lines=Developing%202D%20and%203D%20interactive%20experiences;Captivated%20by%20learning%20through%20play%20and%20simulations;Open%20to%20prototyping%2C%20play%20testing%2C%20%26%20polishing%20with%20others)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yazmyns/) [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Yazmynthe1@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white)](https://sites.google.com/view/ysims-portfolio/main-projects?authuser=0)
 
@@ -10,16 +10,17 @@
 
 ## About Me
 
-I’m a Computer Science graduate and developer who enjoys solving problems and creating experiences. My background includes software and game development internships, but I specialize in Unity (C#) Gameplay Programming. I enjoy implementing systems, physics, and player mechanics but I'm familiar animation and optimization programming as well. I’ve managed game development teams utilizing the agile methodology and I’ve shipped 5+ Unity titles (check out AmIY2K and Well Witches in my portfolio).
-In my non-technical roles, I like to find and solve problems. For example, I created a data analysis project to track how often employees are assigned to different jobs. Then I created a scheduler application to distribute assignments more evenly.
-My most used languages are C#, C++, and Python, but I have experience with SQL, JavaScript, HTML, and CSS as well. I’ve worked both collaboratively and independently: in person and remote. My projects have ranged from gameplay artificial intelligence to web applications and data tracking tools.
-What drives me to keep developing is projects where I can see a direct impact, like a player who enjoyed a game mechanic I implemented or a coworker impressed with my scheduler’s features.
+Unity C# Gameplay Programmer with multiple years of experience and over 5 shipped titles. I enjoy developing UI & gameplay systems and player controllers & physics. I have familiarity with animation, pathfinding, and optimization programming as well. I’ve also implemented backend features like Leaderboards, Mobile Advertisements, Saving/Load, Localization, and Multiplayer. My most used languages are C#, C++, and Python.
+
+Outside Gameplay programming, I’ve worked as a Lead Engineer managing version control through PR reviews, and merge conflict resolutions. I’ve onboarded over 15 non programmers onto Unity and version control to speed up production. I have QA Tested several games, leaving detailed bug reports and going back and resolving those bugs myself. I’ve also some experience as a Project Manager leading and organizing production using agile methodologies (like SCRUM and Kanban).
+
+What drives me to keep developing is my passion for the craft. I enjoy creating projects where I can see a direct impact, like a player who enjoyed a game mechanic I implemented or a coworker impressed with my solo dev games. Explore my projects and feel free to reach out!
 
 - ⌖ **Location** · San Francisco Bay Area
 - ⌗ **Experience** · 5+ years making and shipping games
 - ◎ **Education** · University of California: Santa Cruz
 - ⟳ **Learning** · VR/AR Game Development
-- ✦ **Fun fact** · I'll come back for this one...
+- ✦ **Fun fact** · I was once inspired by a Programming Book to create an open source C# library reference page.
 
 > Building something interesting? Let's connect: Yazmynthe1@gmail.com
 
