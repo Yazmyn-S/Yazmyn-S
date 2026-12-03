@@ -26,7 +26,11 @@ What drives me to keep developing is my passion for the craft. I enjoy creating 
 
 ## Featured Projects
 
+- [Am I Y2K?](https://github.com/ethanbeez/AmIY2K) - My Global Game Jam 2025 submission, showcased at GDC 2025 and streamed by Dana E Night on Twitch.
+- [When Piggies Fly](https://github.com/Yazmyn-S/WhenPigsFly) - An arcade style endless runner I created as a solo developer.
 - [Paradise Project](https://github.com/Think-Round-Inc/PP-360-walkthrough) — A 3D Art Walkthrough that serves as a reminder that we are all apart of one big human family.
+- [C# Reference Site](https://github.com/Yazmyn-S/C-Sharp-Reference) - An interactive C# Notebook that I update as I learn more about the language.
+- Hide-n-Seek (In development) - A VR game prototype I made as a solo developer. 
 
 ## Stack
 
@@ -47,14 +51,13 @@ What drives me to keep developing is my passion for the craft. I enjoy creating 
 
 ## GitHub Statistics
 
-
 <p align="center">
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
       <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yazmyn-S&amp;layout=donut&amp;langs_count=8&amp;theme=cobalt&amp;hide_border=true" alt="Donut chart of languages in Yazmyn Sims’s public repositories" />
       <br>  
       <img src="https://streak-stats.demolab.com/?user=Yazmyn-S&amp;theme=cobalt&amp;hide_border=true&amp;background=193549" alt="GitHub contribution streak" />
       <br>
-      <img width="58%" src="https://github-readme-stats.vercel.app/api?username=Yazmyn-S&amp;show_icons=true&amp;theme=cobalt&amp;hide_border=true" alt="Yazmyn Sims GitHub stats" />
+      <img width="58%" src="https://github-readme-stats.vercel.app/api?username=Yazmyn-S&amp;show_icons=true&amp;theme=cobalt&amp;hide_border=true" alt="GitHub Stats" />
     
   </a>
 </p>
