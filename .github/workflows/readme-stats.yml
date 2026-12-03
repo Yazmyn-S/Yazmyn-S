@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: "17 3 * * *"
 
+concurrency:
+  group: profile-stats-cards
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -23,12 +27,37 @@ jobs:
           token: ${{ secrets.README_STATS_TOKEN }}
           fail_on_error: true
 
-      - name: Save stats card
+      - name: Generate languages donut
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: "username=Yazmyn-S&layout=donut&langs_count=8&theme=cobalt&hide_border=true"
+          path: profile/top-langs.svg
+          token: ${{ secrets.README_STATS_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate streak card
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: "user=Yazmyn-S&theme=cobalt&hide_border=true&background=193549&disable_animations=true"
+          path: profile/streak.svg
+          token: ${{ secrets.README_STATS_TOKEN }}
+
+      - name: Generate activity graph
+        uses: maurodesouza/github-readme-activity-graph-action@v1
+        with:
+          username: Yazmyn-S
+          options: "theme=cobalt&hide_border=true&area=true"
+          output_path: profile/activity-graph.svg
+          token: ${{ secrets.README_STATS_TOKEN }}
+
+      - name: Save cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/stats.svg
+          git add profile/stats.svg profile/top-langs.svg profile/streak.svg profile/activity-graph.svg
           if ! git diff --cached --quiet; then
-            git commit -m "Update GitHub Stats card"
+            git commit -m "Update GitHub profile cards"
+            git pull --rebase
             git push
           fi
