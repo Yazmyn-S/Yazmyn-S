@@ -57,8 +57,7 @@ What drives me to keep developing is my passion for the craft. I enjoy creating 
       <br>  
       <img src="https://streak-stats.demolab.com/?user=Yazmyn-S&amp;theme=cobalt&amp;hide_border=true&amp;background=193549" alt="GitHub contribution streak" />
       <br>
-      <img width="58%" src="https://github-readme-stats.vercel.app/api?username=Yazmyn-S&amp;show_icons=true&amp;theme=cobalt&amp;hide_border=true" alt="GitHub Stats" />
-    
+      <img width="58%" src="./profile/stats.svg" alt="GitHub Stats for Yazmyn-S" />    
   </a>
 </p>
 
