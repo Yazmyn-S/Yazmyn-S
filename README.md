@@ -53,15 +53,15 @@ What drives me to keep developing is my passion for the craft. I enjoy creating 
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-      <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yazmyn-S&amp;layout=donut&amp;langs_count=8&amp;theme=cobalt&amp;hide_border=true" alt="Donut chart of languages in Yazmyn Sims’s public repositories" />
-      <br>  
-      <img src="https://streak-stats.demolab.com/?user=Yazmyn-S&amp;theme=cobalt&amp;hide_border=true&amp;background=193549" alt="GitHub contribution streak" />
-      <br>
-      <img width="58%" src="./profile/stats.svg" alt="GitHub Stats for Yazmyn-S" />    
+    <img width="38%" src="./profile/top-langs.svg" alt="Donut chart of languages in Yazmyn Sims’s public repositories" />
+    <br>
+    <img src="./profile/streak.svg" alt="GitHub contribution streak" />
+    <br>
+    <img width="58%" src="./profile/stats.svg" alt="GitHub Stats for Yazmyn-S" />
   </a>
 </p>
 
-[![GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Yazmyn-S&theme=cobalt&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![GitHub activity graph](./profile/activity-graph.svg)](https://github.com/ashutosh00710/github-readme-activity-graph)
 [![Yazmyn Sims trophies](./trophy.svg)](https://github.com/ryo-ma/github-profile-trophy)
 
 <picture>
