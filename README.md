@@ -20,7 +20,6 @@ What drives me to keep developing is my passion for the craft. I enjoy creating 
 - ⌗ **Experience** · 5+ years making and shipping games
 - ◎ **Education** · University of California: Santa Cruz
 - ⟳ **Learning** · VR/AR Game Development
-- ✦ **Fun fact** · I was once inspired by a Programming Book to create an open source C# library reference page.
 
 > Building something interesting? Let's connect: Yazmynthe1@gmail.com
 
